@@ -1,0 +1,9 @@
+torch>=1.13.0
+torchvision>=0.14.0
+numpy>=1.23.0
+pillow>=9.0.0
+opencv-python>=4.5.0
+pyyaml>=6.0
+tqdm>=4.65.0
+huggingface-hub>=0.16.0
+transformers>=4.30.0
